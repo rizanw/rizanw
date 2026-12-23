@@ -20,7 +20,7 @@
 
 **Projects**
 
-• [golem](https://golem.rzndwb.xyz/) `macOS CLI` - keep an Apple Silicon Mac awake as an always-on home server<br>• [steno-spec](https://github.com/rizanw/steno-spec) `CLI & IDE Plugins` - shorthand specs (SDD) for any coding agent<br>• [welfin](https://welfin.rzndwb.xyz/) `iOS & Android` - local first personal finance app<br>• Go libraries: [failsafecall](https://github.com/rizanw/go-failsafecall), [retry](https://github.com/rizanw/go-retry), & [log](https://github.com/rizanw/go-log) - resilience and logging building blocks<br>• [MUSDE](https://musde.rzndwb.xyz/) `Game` - space endless runner you steer with bare hands
+• [golem](https://golem.rzndwb.xyz/) `macOS` - keep Mac awake as an always-on home server<br>• [steno-spec](https://github.com/rizanw/steno-spec) `CLI & IDE Plugins` - shorthand specs (SDD) for any coding agent<br>• [welfin](https://welfin.rzndwb.xyz/) `iOS & Android` - local first personal finance app<br>• Go libraries: [failsafecall](https://github.com/rizanw/go-failsafecall), [retry](https://github.com/rizanw/go-retry), & [log](https://github.com/rizanw/go-log) - resilience and logging building blocks<br>• [MUSDE](https://musde.rzndwb.xyz/) `Game` - space endless runner you steer with bare hands
 </td>
 <td width="50%" valign="top">
 
